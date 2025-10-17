@@ -1,0 +1,187 @@
+.custom-core-services {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+.custom-core-services .content-wrapper {
+  text-align: left;
+  padding-right: 40px;
+}
+
+.custom-core-services .service-title {
+  font-size: 24px !important;
+  font-weight: normal !important;
+  color: #F44730 !important;
+  letter-spacing: 4px !important;
+  text-transform: uppercase !important;
+  margin-bottom: 10px !important;
+  font-family: 'Epilogue', sans-serif !important;
+}
+
+.custom-core-services .service-desc {
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #171717 !important;
+  margin-bottom: 30px !important;
+}
+
+.custom-core-services .btn-wrapper {
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .custom-core-services .btn-wrapper {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+}
+
+.custom-services-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.custom-services-list li {
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 2.5 !important;
+  color: #67687A !important;
+  padding: 25px !important;
+  position: relative !important;
+  margin-bottom: 20px !important;
+  transition: all 0.3s ease;
+  background: #fcfaf3;
+  border-radius: 10px;
+  border-left: 3px solid #F44730;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.custom-services-list li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(244, 71, 48, 0.15);
+  background: #fcfaf3;
+}
+
+.service-link {
+  color: #67687A !important;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.service-link:hover {
+  color: #F44730 !important;
+  text-decoration: none;
+}
+
+/* Remove individual card styling for items inside tax-services */
+.tax-services .custom-services-list li,
+.tax-services .custom-services-list li:hover {
+  background: transparent;
+  border-left: none;
+  box-shadow: none;
+  transform: none;
+  padding: 5px 15px 5px 25px !important;
+}
+
+.custom-services-list li::before {
+  content: "•" !important;
+  color: #F44730 !important;
+  font-size: 30px !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+.service-group {
+  margin-bottom: 20px !important;
+}
+
+.service-group.tax-services {
+  background: #fcfaf3;
+  border-radius: 10px;
+  border-left: 4px solid #F44730;
+  padding: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.service-group.tax-services:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(244, 71, 48, 0.15);
+  background: #fff;
+}
+
+.custom-services-list li.has-sub {
+  margin-top: 0 !important;
+  font-weight: 500 !important;
+  margin-bottom: 5px !important;
+  font-size: 18px !important;
+  color: #67687A !important;
+}
+
+/* Special style for Tax Services heading */
+.tax-services .custom-services-list li.has-sub {
+  font-weight: 400 !important;
+}
+
+.sub-services-list {
+  padding-left: 20px !important;
+  margin: 10px 0 0 0 !important;
+}
+
+.sub-service-dash {
+  display: inline-block !important;
+  width: 15px !important;
+  margin-right: 10px !important;
+}
+
+.custom-services-list .sub-services-list li {
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  color: #67687A !important;
+  line-height: 2 !important;
+  padding: 5px 15px 5px 25px !important;
+  position: relative !important;
+  text-indent: 20px !important;
+  margin-bottom: 5px !important;
+  transition: all 0.3s ease;
+}
+
+.tax-services .sub-services-list li {
+  color: #525252 !important;
+  padding-left: 30px !important;
+  transition: all 0.3s ease;
+}
+
+.tax-services .sub-services-list li:hover {
+  transform: translateX(5px);
+}
+
+.tax-service-link {
+  color: #525252 !important;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.tax-service-link:hover {
+  color: #F44730 !important;
+  text-decoration: none;
+}
+
+.custom-services-list .sub-services-list li .sub-service-dash {
+  position: absolute !important;
+  left: 0 !important;
+}
+
+.sub-service-dash {
+  color: #67687A !important;
+  font-weight: 400 !important;
+  margin-right: 5px !important;
+}

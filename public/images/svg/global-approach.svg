@@ -1,0 +1,33 @@
+<svg 
+    width="64" 
+    height="64" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="2" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Globe Circle -->
+    <circle cx="32" cy="32" r="20"/>
+
+    <!-- Improved Longitudinal Lines -->
+    <path d="M32 12c6 4 10 10 10 20s-4 16-10 20"/>
+    <path d="M32 12c-6 4-10 10-10 20s4 16 10 20"/>
+    
+    <!-- Improved Latitudinal Lines -->
+    <ellipse cx="32" cy="32" rx="18" ry="8"/>
+    <ellipse cx="32" cy="32" rx="18" ry="12" transform="rotate(30,32,32)"/>
+    <ellipse cx="32" cy="32" rx="18" ry="12" transform="rotate(-30,32,32)"/>
+    
+    <!-- People Icons (Representing Needs of All) -->
+    <circle cx="12" cy="52" r="3"/>
+    <circle cx="32" cy="56" r="3"/>
+    <circle cx="52" cy="52" r="3"/>
+    
+    <!-- Connecting Arcs (Symbolizing Inclusion and AI & ML) -->
+    <path d="M15 50c5-8 15-8 20 0"/>
+    <path d="M45 50c-5-8-15-8-20 0"/>
+    
+</svg>

@@ -1,0 +1,53 @@
+.history-content .section-title h2 {
+  font-size: 24px !important;
+  line-height: 1.2;
+}
+
+.history-listing-box .single-listing-box {
+  background-color: #fcfaf3;
+  padding: 25px;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  border-left: 3px solid #F44730;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.history-listing-box .single-listing-box .listing-box-icon-wrap {
+  background-color: #F44730;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 20px;
+}
+
+.history-listing-box .single-listing-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.history-listing-box .single-listing-box:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.history-listing-box .single-listing-box .listing-box-info {
+  flex-grow: 1;
+}
+
+.history-listing-box .single-listing-box .listing-box-info h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.history-listing-box .single-listing-box .listing-box-info p {
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}

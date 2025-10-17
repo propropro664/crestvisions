@@ -1,0 +1,149 @@
+/* Section Spacing Overrides */
+.hero-area {
+    margin-bottom: 20px;
+}
+
+/* Standard section spacing */
+section {
+    padding: 20px 0;
+}
+
+/* Specific section adjustments */
+.counter-area-three {
+    padding: 25px 0;
+    margin: 0;
+    background: #242424;
+}
+
+.counter-area-three .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.counter-area-three .counter-item-box-wrap {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0;
+}
+
+.counter-area-three .counter-item-wrap {
+    flex: 1;
+}
+
+.counter-area-three .counter-text {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.counter-area-three .counter-item {
+    display: flex;
+    align-items: baseline;
+}
+
+.counter-area-three .counter {
+    font-size: 36px;
+    line-height: 1;
+    -webkit-text-stroke: 1px #fff;
+    color: transparent;
+}
+
+.counter-area-three .counter-sign {
+    color: #fff;
+    font-size: 24px;
+    margin-left: 4px;
+}
+
+.industries-section {
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+.service-section {
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+.brand-area {
+    padding: 10px 0 0 !important;
+    margin: 0 !important;
+}
+
+.brand-area .section-title {
+    margin-bottom: 15px !important;
+}
+
+/* Override any other margins */
+.brand-area .mb-96 {
+    margin-bottom: 15px !important;
+}
+
+/* Adjust Why Choose Section top spacing */
+.history-area {
+    padding-top: 0 !important;
+    margin-top: -10px !important;
+    padding-bottom: -10px !important;
+}
+
+/* Additional overrides to ensure minimal spacing */
+.brand-area + * {
+    margin-top: -10px !important;
+}
+
+.brand-area .container,
+.history-area .container {
+    margin-top: 0 !important;
+    margin-bottom: -50 !important;
+}
+
+.history-area {
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+.price-two-area {
+    padding: 20px 0 !important;
+    margin-bottom: -20px !important;
+}
+
+.price-two-area .section-title {
+    margin-bottom: -15px !important;
+}
+
+.price-two-area .mt-60 {
+    margin-top: 20px !important;
+}
+
+.testimonial-section {
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+.blog-section {
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    section {
+        padding: 20px 0;
+    }
+
+    .hero-area {
+        margin-bottom: 20px;
+    }
+
+    .counter-area-three,
+    .industries-section,
+    .service-section,
+    .brand-section,
+    .history-area,
+    .price-section,
+    .testimonial-section,
+    .blog-section {
+        padding: 20px 0;
+        margin-bottom: 20px;
+    }
+}

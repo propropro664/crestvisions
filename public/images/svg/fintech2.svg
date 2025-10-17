@@ -1,0 +1,30 @@
+<svg 
+    width="64" 
+    height="64" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="2" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Mobile Device (Represents Digital Finance) -->
+    <rect x="18" y="8" width="28" height="48" rx="6"/>
+    
+    <!-- Notch -->
+    <rect x="26" y="8" width="12" height="3" rx="1"/>
+
+    <!-- Home Button -->
+    <circle cx="32" cy="50" r="2"/>
+
+    <!-- Dollar Coin -->
+    <circle cx="32" cy="28" r="8"/>
+    <path d="M30 25h4c1 0 2 1 2 2s-1 2-2 2h-4c-1 0-2 1-2 2s1 2 2 2h4"/>
+
+    <!-- Blockchain (Symbolizing AI & ML in Fintech) -->
+    <rect x="18" y="40" width="8" height="8"/>
+    <rect x="38" y="40" width="8" height="8"/>
+    <line x1="26" y1="44" x2="38" y2="44"/>
+
+</svg>

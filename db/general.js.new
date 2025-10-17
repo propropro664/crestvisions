@@ -1,0 +1,25 @@
+// ... (previous code remains the same until testimonials section)
+
+// ============================ | Testimonials | ============================
+export const testimonials = [
+  {
+    name: "Khulod",
+    position: "CEO - Creative Hub Events",
+    text: "We've seen significant improvements in our internal processes since partnering with "Crest Visions". Their auditors are meticulous, and their recommendations have made our operations smoother and more compliant.",
+    rating: 5
+  },
+  {
+    name: "Ahmed",
+    position: "Finance Executive - Mike N Dad FZC",
+    text: "The team at "Crest Visions" exceeded our expectations. Their audit process was efficient, transparent, and thorough, helping us gain valuable insights into our financial operations. Highly professional and reliable—an absolute pleasure to work with!",
+    rating: 5
+  },
+  {
+    name: "Hussain",
+    position: "CEO - Classic Escape Tourism",
+    text: "The personalized service at "Crest Visions" is unbeatable. I trust them completely with my financial matters.",
+    rating: 5
+  }
+];
+
+// ... (rest of the code remains the same)

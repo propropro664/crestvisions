@@ -1,0 +1,43 @@
+.brand-area {
+  background-color: #1a1a1a;
+  border-radius: 30px;
+  padding: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-slider {
+  padding: 20px 0;
+}
+
+.brand-slide {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.brand-img-bg-black {
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.brand-img-bg-black:hover {
+  transform: scale(1.05);
+}
+
+/* Override slick slider default styles */
+.slick-track {
+  display: flex !important;
+  align-items: center;
+}
+
+.brand-area .slick-prev,
+.brand-area .slick-next {
+  display: none !important;
+}
+
+.brand-area h3 {
+  color: #fff;
+}

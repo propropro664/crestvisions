@@ -1,0 +1,22 @@
+.mainmenu ul ul li ul,
+.mainmenu ul ul li ul *,
+.mainmenu ul ul li ul a {
+  pointer-events: none !important;
+  cursor: default !important;
+  text-decoration: none !important;
+}
+
+.mainmenu ul ul li ul::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9998;
+  display: none;
+}
+
+.mainmenu ul ul li:hover > ul::before {
+  display: block;
+}

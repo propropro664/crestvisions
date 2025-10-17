@@ -1,0 +1,17 @@
+.custom-services-list .service-item {
+  transition: all 0.3s ease;
+}
+
+.custom-services-list .service-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(244, 71, 48, 0.15);
+  background: #fff;
+}
+
+.service-title {
+  transition: color 0.3s ease;
+}
+
+.service-item:hover .service-title {
+  color: #F44730;
+}

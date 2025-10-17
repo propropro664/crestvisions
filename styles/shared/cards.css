@@ -1,0 +1,167 @@
+/* Base Card Styles */
+.cv-card {
+  background: #fff;
+  border-radius: 10px;
+  border-left: 3px solid #F44730;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out !important;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.cv-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 8px 20px rgba(244, 71, 48, 0.15) !important;
+}
+
+.cv-card-body {
+  padding: 25px;
+}
+
+/* Card with Left Border */
+.cv-card-border-left {
+  border-left: 3px solid #F44730;
+}
+
+/* Card with Icon */
+.cv-card-icon {
+  text-align: center;
+}
+
+.cv-card-icon .service-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.cv-card-icon:hover .service-icon {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(244, 71, 48, 0.2);
+}
+
+/* Card Title Styles */
+.cv-card-title {
+  font-size: 20px !important;
+  color: #171717 !important;
+  margin: 0 0 15px 0 !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+}
+
+/* Card Description Styles */
+.cv-card-description {
+  font-size: 16px !important;
+  color: #67687A !important;
+  line-height: 1.6 !important;
+  margin: 0 !important;
+}
+
+/* Card Link Styles */
+.cv-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.cv-card-link:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Card Grid Container */
+.cv-card-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding: 20px 0;
+}
+
+/* Card Section Styles */
+.cv-card-section {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.cv-card-section .section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.cv-card-section .section-heading {
+  font-size: 24px;
+  color: #F44730;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-family: 'Epilogue', sans-serif;
+  font-weight: normal;
+}
+
+.cv-card-section .section-subheading {
+  font-size: 36px;
+  color: #171717;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Card Variations */
+
+/* Minimal Card */
+.cv-card-minimal {
+  background: transparent;
+  box-shadow: none;
+}
+
+.cv-card-minimal:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Highlighted Card */
+.cv-card-highlighted {
+  border: 2px solid #F44730;
+}
+
+/* Card with Background */
+.cv-card-bg {
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+/* Card with Hover Effects */
+.cv-card-hover-scale:hover {
+  transform: scale(1.03);
+}
+
+.cv-card-hover-border:hover {
+  border-color: #F44730;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .cv-card-body {
+    padding: 20px;
+  }
+
+  .cv-card-title {
+    font-size: 20px;
+    margin: 15px 0 10px;
+  }
+
+  .cv-card-description {
+    font-size: 14px;
+  }
+
+  .cv-card-icon .service-icon {
+    width: 60px;
+    height: 60px;
+  }
+}

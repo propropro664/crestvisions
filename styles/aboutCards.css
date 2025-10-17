@@ -1,0 +1,55 @@
+.feature-card {
+  background: #fcfaf3;
+  border-radius: 15px;
+  padding: 1.5rem !important;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border: none !important;
+  border-left: 3px solid #f44730 !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05) !important;
+}
+
+
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(244, 71, 48, 0.15) !important;
+}
+
+.feature-card:hover .feature-icon {
+  background-color: #f44730 !important;
+  transform: scale(1.1);
+}
+
+.feature-icon {
+  background-color: #f44730;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.feature-text {
+  color: #444;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.feature-card:hover .feature-text {
+  color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .feature-card {
+    padding: 1.2rem !important;
+  }
+  
+  .feature-text {
+    font-size: 0.9rem;
+  }
+}

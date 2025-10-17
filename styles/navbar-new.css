@@ -1,0 +1,114 @@
+/* Base styles for dropdowns */
+.nav-item.dropdown {
+  position: relative;
+}
+
+.vertical-dropdown-menu {
+  background: #fcfaf3;
+  border-radius: 4px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  z-index: 1000;
+  padding: 10px 0;
+  margin-top: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+
+/* Show dropdown */
+.nav-item.dropdown.show .vertical-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Vertical menu list */
+.vertical-menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vertical-menu-item {
+  position: relative;
+  padding: 0;
+}
+
+.vertical-menu-item .dropdown-header-link {
+  padding: 8px 20px;
+  color: #333;
+  text-decoration: none;
+  display: block;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.vertical-menu-item:hover > .dropdown-header-link {
+  color: #F44730;
+  background: rgba(244, 71, 48, 0.1);
+}
+
+/* Submenu indicators */
+.vertical-menu-item.has-submenu > .dropdown-header-link:after {
+  content: '›';
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.7;
+}
+
+/* Submenu container */
+.submenu-container {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.2s;
+}
+
+.vertical-menu-item:hover > .submenu-container {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Submenu nested */
+.submenu-nested {
+  background: #fcfaf3;
+  border-radius: 4px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  min-width: 220px;
+  padding: 10px 0;
+  margin-left: 1px;
+}
+
+/* Add subtle border between items */
+.vertical-menu-item:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Animation for menu items */
+@keyframes fadeInMenuItem {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.vertical-menu-item {
+  animation: fadeInMenuItem 0.2s ease forwards;
+}
+
+/* Fix submenu positioning */
+.vertical-menu-item:last-child .submenu-container {
+  top: auto;
+  bottom: 0;
+}

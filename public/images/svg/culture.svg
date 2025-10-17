@@ -1,0 +1,26 @@
+<svg 
+    width="64" 
+    height="64" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="2" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Globe (Symbolizing Global Culture) -->
+    <circle cx="32" cy="24" r="12"/>
+    <line x1="32" y1="12" x2="32" y2="36"/> 
+    <path d="M20 24c4-4 8-6 12-6s8 2 12 6c-4 4-8 6-12 6s-8-2-12-6z"/>
+    
+    <!-- People Icons (Symbolizing Diversity) -->
+    <circle cx="12" cy="48" r="3"/>
+    <circle cx="32" cy="52" r="3"/>
+    <circle cx="52" cy="48" r="3"/>
+    
+    <!-- Hands Holding the Globe (Symbolizing Unity) -->
+    <path d="M24 40c-6 2-10 6-12 12"/>
+    <path d="M40 40c6 2 10 6 12 12"/>
+    
+</svg>

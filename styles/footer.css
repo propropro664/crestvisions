@@ -1,0 +1,13 @@
+.footer-desc br {
+  margin: 0.5rem 0;
+  display: block;
+  content: "";
+}
+
+.footer-desc {
+  line-height: 1.6;
+}
+
+.footer-desc-wrap {
+  max-width: 800px;
+}

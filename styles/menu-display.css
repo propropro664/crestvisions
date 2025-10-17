@@ -1,0 +1,18 @@
+.mega-menu-link {
+  display: block;
+  text-decoration: none;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+/* Style for display-only menu items */
+span.mega-menu-link {
+  color: inherit;
+  cursor: default !important;
+  pointer-events: none;
+  user-select: none;
+}
+
+span.mega-menu-link:hover {
+  color: inherit;
+}

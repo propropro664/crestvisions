@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.crestvisions.ae/
+
+# Sitemaps
+Sitemap: https://www.crestvisions.ae/sitemap.xml

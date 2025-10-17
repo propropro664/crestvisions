@@ -1,0 +1,23 @@
+<svg 
+    width="64" 
+    height="64" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="2" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Test Case (Rectangle with Check Mark) -->
+    <rect x="10" y="12" width="44" height="14" rx="2"/>
+    <polyline points="18,18 22,22 28,16"/>
+    
+    <!-- Test Blocks -->
+    <rect x="10" y="30" width="14" height="14" rx="2"/>
+    <rect x="28" y="30" width="26" height="14" rx="2"/>
+    
+    <rect x="10" y="48" width="14" height="14" rx="2"/>
+    <rect x="28" y="48" width="26" height="14" rx="2"/>
+    
+</svg>

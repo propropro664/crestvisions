@@ -1,0 +1,119 @@
+/* Menu structure */
+.vertical-menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vertical-menu-item {
+  position: relative !important;
+}
+
+.vertical-menu-item > .dropdown-header-link {
+  padding: 6px 20px 6px 12px;
+  display: block;
+  color: #333;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+/* Dropdown styling */
+.vertical-dropdown-menu,
+.submenu-container {
+  background: #fcfaf3;
+  border-radius: 4px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+  padding: 8px 0;
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+/* First level dropdown */
+.vertical-dropdown-menu {
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+}
+
+/* Submenu dropdown */
+.submenu-container {
+  top: -8px;  /* Align with the parent menu's padding */
+  left: 100%;
+  margin-left: 1px;
+  z-index: 1001;
+}
+
+/* Level 3 submenu positioning */
+.submenu-container .submenu-container {
+  top: 100%;
+  left: 0;
+  margin-left: 0;
+  margin-top: -8px;
+}
+
+/* Level 3 menu positioning correction */
+.submenu-nested .vertical-menu-item:hover > .submenu-container {
+  left: 100%;
+  top: 0;
+}
+
+/* Show dropdowns on hover */
+.nav-item.dropdown:hover > .vertical-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+.vertical-menu-item:hover > .submenu-container {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Arrow indicator for submenus */
+.vertical-menu-item.has-submenu > .dropdown-header-link::after {
+  content: '›';
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Hover effects */
+.vertical-menu-item > .dropdown-header-link:hover {
+  color: #F44730;
+  background-color: rgba(244, 71, 48, 0.1);
+}
+
+/* Tech menu specific styling */
+.vertical-menu-item.tech-submenu > .submenu-container {
+  top: 0;
+}
+
+/* Level 3 menu specific adjustments */
+.submenu-nested .vertical-menu-item > .submenu-container {
+  top: 0;
+  left: 100%;
+  margin-top: 0;
+}
+
+/* Screen edge handling */
+@media (min-width: 992px) {
+  .nav-item.dropdown:last-child .vertical-dropdown-menu,
+  .nav-item.dropdown:nth-last-child(2) .vertical-dropdown-menu {
+    left: auto;
+    right: 0;
+  }
+
+  .nav-item.dropdown:last-child .submenu-container,
+  .nav-item.dropdown:nth-last-child(2) .submenu-container {
+    left: auto;
+    right: 100%;
+    margin-left: 0;
+    margin-right: 1px;
+  }
+}

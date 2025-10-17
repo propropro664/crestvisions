@@ -1,0 +1,57 @@
+/* Mobile menu styles */
+@media (max-width: 991px) {
+  .menu-area {
+    padding: 15px 0;
+  }
+
+  .mainmenu ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .mainmenu li {
+    position: relative;
+    display: block;
+    padding: 0;
+  }
+
+  .mainmenu li a {
+    padding: 10px 15px;
+    display: block;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .mainmenu li ul {
+    display: none;
+    background: #333;
+    padding: 0;
+  }
+
+  .mainmenu li ul li {
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .mainmenu li ul a {
+    padding-left: 25px;
+  }
+
+  .mainmenu li ul ul a {
+    padding-left: 35px;
+  }
+
+  .has-child-menu > a:before {
+    content: '+';
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .has-child-menu.open > a:before {
+    content: '-';
+  }
+}
+
+/* Preserve only mobile styles */

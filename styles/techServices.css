@@ -1,0 +1,72 @@
+.tech-services-section {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.tech-services-section .section-title {
+  margin-bottom: 50px;
+}
+
+.tech-services-section .section-title h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #171717;
+  font-weight: 600;
+}
+
+.tech-services-section .section-title p {
+  font-size: 18px;
+  color: #67687A;
+  margin-bottom: 30px;
+}
+
+.tech-services-section .service-card {
+  background: #fcfaf3;
+  border-radius: 10px;
+  border-left: 3px solid #F44730;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+  overflow: hidden;
+}
+
+.tech-services-section .service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(244, 71, 48, 0.15);
+}
+
+.tech-services-section .service-card-body {
+  padding: 30px;
+}
+
+.tech-services-section .service-title {
+  font-size: 24px;
+  color: #171717;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.tech-services-section .service-description {
+  font-size: 16px;
+  color: #67687A;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tech-service-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.tech-service-link:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Ensure the hover effect works when hovering the link */
+.tech-service-link:hover .service-card {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(244, 71, 48, 0.15);
+}

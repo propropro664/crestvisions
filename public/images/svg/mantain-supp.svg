@@ -1,0 +1,21 @@
+<svg 
+    width="64" 
+    height="64" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="2.5" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Headset (Symbolizing Support) -->
+    <path d="M16 40v-8a16 16 0 1 1 32 0v8"/>
+    <rect x="10" y="36" width="8" height="12" rx="2"/>
+    <rect x="46" y="36" width="8" height="12" rx="2"/>
+    
+    <!-- Microphone -->
+    <line x1="32" y1="48" x2="32" y2="54"/>
+    <circle cx="32" cy="56" r="2"/>
+
+</svg>

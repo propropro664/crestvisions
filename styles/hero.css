@@ -1,0 +1,36 @@
+.hero-images-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-bg-image {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.hero-bg-image.active {
+  opacity: 1;
+}
+
+.hero-bg-image.transitioning {
+  opacity: 0;
+}
+
+.hero-bg-image.next-image {
+  opacity: 0;
+}
+
+.hero-area {
+  min-height: 80vh;
+  background-color: #242424;
+  position: relative;
+  overflow: hidden;
+}

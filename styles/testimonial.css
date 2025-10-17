@@ -1,0 +1,91 @@
+.quote-icon {
+  color: #FF4A17;
+  font-size: 3rem;
+  opacity: 0.4;
+  transform: scaleX(-1);
+}
+
+.testimonial-author::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  background-color: #FF4A17;
+  margin: 8px 0;
+}
+
+.text-testimonial {
+  line-height: 1.6;
+}
+
+.testimonial-author h5 {
+  margin-bottom: 4px !important;
+}
+
+.testimonial-author p {
+  opacity: 0.8;
+}
+
+.testimonial-card {
+  background: #fcfaf3;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 380px !important;
+}
+
+.card-body {
+  border-left: 3px solid #FF4A17 !important;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card:hover .quote-icon {
+  color: #FF4A17;
+  opacity: 0.6;
+}
+
+/* Custom pagination lines */
+.swiper-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.swiper-pagination-bullet {
+  width: 20px !important;
+  height: 2px !important;
+  border-radius: 0 !important;
+  background: #E0E0E0 !important;
+  opacity: 1 !important;
+  margin: 0 !important;
+  transition: all 0.3s ease;
+}
+
+/* Custom pagination dots */
+.swiper-pagination-bullet {
+  width: 25px !important;
+  height: 3px !important;
+  border-radius: 0 !important;
+  background: #ddd !important;
+  opacity: 1 !important;
+  margin: 0 4px !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #FF4A17 !important;
+}
+
+/* Removing the dynamic bullet scaling */
+.swiper-pagination-bullets-dynamic .swiper-pagination-bullet-active-main {
+  transform: none !important;
+}
+
+.swiper-pagination-bullets-dynamic .swiper-pagination-bullet {
+  transform: none !important;
+}

@@ -1,0 +1,24 @@
+/* Direct heading overrides */
+h2.main-section-title,
+.section-title h2,
+.industries-section .section-title h2,
+.testimonial-section .section-title h2,
+.price-section .section-title h2,
+.blog-section .section-title h2 {
+    font-size: 36px !important;
+    line-height: 1.2 !important;
+    font-weight: 600 !important;
+    margin-bottom: 30px !important;
+    font-family: 'Epilogue', sans-serif !important;
+}
+
+@media (max-width: 768px) {
+    h2.main-section-title,
+    .section-title h2,
+    .industries-section .section-title h2,
+    .testimonial-section .section-title h2,
+    .price-section .section-title h2,
+    .blog-section .section-title h2 {
+        font-size: 28px !important;
+    }
+}

@@ -1,0 +1,37 @@
+.site-social.footer-three-social {
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.site-social.footer-three-social li:first-child {
+  margin-right: 15px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.site-social.footer-three-social li a {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.site-social.footer-three-social li a:hover {
+  background-color: #F44730;
+  color: #fff;
+}
+
+/* Mobile styles */
+@media (max-width: 991px) {
+  .site-social.footer-three-social {
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+}

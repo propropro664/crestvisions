@@ -1,0 +1,33 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="70px"
+  height="68px"
+  viewBox="0 0 200 200"
+  fill="none"
+  stroke="#F44730"
+  stroke-width="10"
+>
+  <!-- Outer Circle -->
+  <circle cx="100" cy="100" r="90" />
+
+  <!-- Silicon Chip Representation -->
+  <rect x="60" y="60" width="80" height="80" rx="10" ry="10" />
+  
+  <!-- Circuit Lines -->
+  <line x1="100" y1="20" x2="100" y2="60" />
+  <circle cx="100" cy="20" r="5" />
+  
+  <line x1="180" y1="100" x2="140" y2="100" />
+  <circle cx="180" cy="100" r="5" />
+  
+  <line x1="100" y1="180" x2="100" y2="140" />
+  <circle cx="100" cy="180" r="5" />
+  
+  <line x1="20" y1="100" x2="60" y2="100" />
+  <circle cx="20" cy="100" r="5" />
+
+  <!-- Text -->
+  <text x="50" y="190" font-size="20" fill="#F44730" stroke="none">
+    DSO
+  </text>
+</svg>

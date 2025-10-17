@@ -1,0 +1,19 @@
+/* Force heading sizes */
+.section-title h2,
+.industries-section .section-title h2,
+.testimonial-section .section-title h2,
+.price-section .section-title h2 {
+    font-size: 36px !important;
+    line-height: 1.2 !important;
+    text-transform: capitalize !important;
+    font-weight: 600 !important;
+}
+
+@media (max-width: 768px) {
+    .section-title h2,
+    .industries-section .section-title h2,
+    .testimonial-section .section-title h2,
+    .price-section .section-title h2 {
+        font-size: 28px !important;
+    }
+}

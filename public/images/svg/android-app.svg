@@ -1,0 +1,31 @@
+<svg 
+    width="64" 
+    height="64" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="2" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Android Head -->
+    <rect x="16" y="20" width="32" height="28" rx="6"/>
+    
+    <!-- Android Antennas -->
+    <line x1="22" y1="10" x2="16" y2="18"/>
+    <line x1="42" y1="10" x2="48" y2="18"/>
+    
+    <!-- Android Eyes -->
+    <circle cx="26" cy="30" r="2"/>
+    <circle cx="38" cy="30" r="2"/>
+    
+    <!-- Android Legs -->
+    <rect x="18" y="50" width="8" height="10" rx="2"/>
+    <rect x="38" y="50" width="8" height="10" rx="2"/>
+    
+    <!-- Android Arms -->
+    <rect x="8" y="26" width="6" height="18" rx="2"/>
+    <rect x="50" y="26" width="6" height="18" rx="2"/>
+
+</svg>

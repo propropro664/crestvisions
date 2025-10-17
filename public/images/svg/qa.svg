@@ -1,0 +1,18 @@
+<svg 
+    width="70px" 
+    height="68px" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="3" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Shield (Symbolizing Protection & Quality) -->
+    <path d="M32 10L14 18v14c0 12 8 22 18 24 10-2 18-12 18-24V18L32 10z"/>
+    
+    <!-- Check Mark (QA Approval) -->
+    <polyline points="24,32 30,38 40,26"/>
+
+</svg>

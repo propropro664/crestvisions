@@ -1,0 +1,78 @@
+.service-benefit {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.service-benefit .section-title {
+  margin-bottom: 50px;
+}
+
+.service-benefit .cv-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  border-left: 3px solid #F44730;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.service-benefit .cv-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(244, 71, 48, 0.15);
+  background: #fff;
+}
+
+.service-benefit .cv-card-body {
+  position: relative;
+}
+
+.service-benefit .cv-card-title {
+  font-size: 20px;
+  color: #171717;
+  margin: 15px 0;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.service-benefit .cv-card-description {
+  font-size: 16px;
+  color: #67687A;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Animation classes */
+.service-benefit .animate-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.service-benefit .animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .service-benefit {
+    padding: 60px 0;
+  }
+
+  .service-benefit .cv-card {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .service-benefit .cv-card-title {
+    font-size: 18px;
+    margin: 12px 0;
+  }
+
+  .service-benefit .cv-card-description {
+    font-size: 14px;
+  }
+}

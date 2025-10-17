@@ -1,0 +1,35 @@
+<svg 
+    width="64" 
+    height="64" 
+    viewBox="0 0 64 64" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg" 
+    stroke="#F44730" 
+    stroke-width="2" 
+    stroke-linecap="round" 
+    stroke-linejoin="round">
+    
+    <!-- Document (Requirements) -->
+    <rect x="16" y="10" width="32" height="44" rx="2"/>
+    
+    <!-- Folded Corner -->
+    <polyline points="40,10 40,18 48,18"/>
+
+    <!-- Title Line -->
+    <line x1="22" y1="18" x2="36" y2="18"/>
+    
+    <!-- Checklist -->
+    <line x1="22" y1="26" x2="36" y2="26"/>
+    <polyline points="18,26 20,28 24,24"/>
+
+    <line x1="22" y1="34" x2="36" y2="34"/>
+    <polyline points="18,34 20,36 24,32"/>
+
+    <line x1="22" y1="42" x2="36" y2="42"/>
+    <polyline points="18,42 20,44 24,40"/>
+
+    <!-- Magnifying Glass (Identification) -->
+    <circle cx="46" cy="40" r="6"/>
+    <line x1="50" y1="44" x2="54" y2="48"/>
+
+</svg>

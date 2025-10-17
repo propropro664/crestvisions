@@ -1,0 +1,40 @@
+/* Reduce blog page top spacing */
+.blog-classic-area {
+    padding-top: 60px !important;
+}
+
+/* Blog title size overrides */
+.blog-box.blog-box-classic .blog-info h2 {
+    font-size: 24px !important;
+    line-height: 1.4 !important;
+    letter-spacing: -0.5px !important;
+    font-weight: 600 !important;
+}
+
+.blog-box.blog-box-classic .blog-info h2 a {
+    color: inherit;
+    transition: color 0.3s;
+}
+
+.blog-box.blog-box-classic .blog-info h2 a:hover {
+    color: #F44730;
+}
+
+/* Responsive overrides */
+@media only screen and (max-width: 991px) {
+    .blog-box.blog-box-classic .blog-info h2 {
+        font-size: 24px !important;
+    }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1200px) {
+    .blog-box.blog-box-classic .blog-info h2 {
+        font-size: 24px !important;
+    }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1400px) {
+    .blog-box.blog-box-classic .blog-info h2 {
+        font-size: 24px !important;
+    }
+}
